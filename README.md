@@ -1,6 +1,6 @@
 # Product Catalog Minimal API
 
-A .NET 11 Minimal API sample for managing products with ASP.NET Core, EF Core, and SQLite. This project accompanies the [Building Production-Ready .NET 11 Minimal APIs](../../overtimetechie/src/content/posts/dotnet-10-minimal-apis.md) article.
+A .NET 11 Minimal API sample for managing products with ASP.NET Core, EF Core, and SQLite. This project accompanies the [Building Production-Ready .NET 11 Minimal APIs](https://overtimetechie.com/posts/dotnet-10-minimal-apis/) article. The article is also available in this workspace at [dotnet-10-minimal-apis.md](../../overtimetechie/src/content/posts/dotnet-10-minimal-apis.md).
 
 > This is a learning sample, not a production-secured service. The API registers authentication and authorization middleware but does not configure an authentication scheme or require authorization on its routes.
 
