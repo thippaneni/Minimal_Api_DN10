@@ -1,0 +1,6 @@
+@ProductCatalog_HostAddress = http://localhost:5278
+
+GET {{ProductCatalog_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
